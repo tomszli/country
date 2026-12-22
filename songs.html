@@ -46,7 +46,7 @@ function show(){
       (pick > -1 ? '<span class="pick">' + (pick+1) + '</span>' : '') + '</li>';
   }
   content.innerHTML = html + "</ol>";
-  if(view === "random"){
+  if(view === "random" && !filtered){
     var items = content.getElementsByTagName("li");
     for(var j=0;j<items.length;j++) items[j].onclick = function(){
       var song = random[Number(this.getAttribute("data-song"))];
